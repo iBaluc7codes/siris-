@@ -1,0 +1,20 @@
+{
+  "id": "C24",
+  "title": "No warning signs, scan shows a ring of redness around the cornea",
+  "input": {
+    "ageYears": 30,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "redness": "ring"
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "D06"
+    ]
+  }
+}

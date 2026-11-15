@@ -1,0 +1,20 @@
+{
+  "id": "C16",
+  "title": "No warning signs, scan shows clearly yellow white of the eye",
+  "input": {
+    "ageYears": 50,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "sclera": "clear"
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "gp_soon",
+    "cards": [
+      "D01"
+    ]
+  }
+}

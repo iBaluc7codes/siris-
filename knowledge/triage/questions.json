@@ -1,0 +1,106 @@
+{
+  "_note": "The warning-sign questions Siris asks every time, in this order (CLAUDE.md hard rule 3). Each question points to the card it comes from. Edit the wording here; the engine reads this file.",
+  "age": {
+    "card": "F11",
+    "en": "How old is the person with the eye problem?",
+    "nl": "Hoe oud is degene met de oogklacht?"
+  },
+  "questions": [
+    {
+      "id": "vision",
+      "card": "F01",
+      "short_en": "Reduced or changed vision",
+      "short_nl": "Minder of anders zien",
+      "en": "Do you see less well, blurred or double with that eye compared with normal?",
+      "nl": "Ziet u minder of anders dan normaal? Wazig, dubbel, kringen rond lampen, lichtflitsen?"
+    },
+    {
+      "id": "pain",
+      "card": "F02",
+      "short_en": "Real eye pain (not just itching or grittiness)",
+      "short_nl": "Echte pijn in het oog (niet alleen jeuk of een vuiltje-gevoel)",
+      "en": "Is there real pain in the eye, more than itching or a gritty feeling?",
+      "nl": "Heeft u echt pijn in het oog, meer dan jeuk of het gevoel dat er een vuiltje in zit?"
+    },
+    {
+      "id": "light",
+      "card": "F03",
+      "short_en": "Light hurts the eye",
+      "short_nl": "Licht doet pijn aan het oog",
+      "en": "Does light hurt the eye, or do you have to keep it shut in normal light?",
+      "nl": "Doet licht pijn aan uw oog of kunt u slecht in het licht kijken?"
+    },
+    {
+      "id": "headache_nausea",
+      "card": "F04",
+      "short_en": "Headache, feeling sick or vomiting",
+      "short_nl": "Hoofdpijn, misselijkheid of braken",
+      "en": "Do you have a headache, or do you feel sick or have you vomited?",
+      "nl": "Heeft u hoofdpijn? Bent u misselijk of moet u overgeven?"
+    },
+    {
+      "id": "contact_lens",
+      "card": "F05",
+      "short_en": "Wears contact lenses",
+      "short_nl": "Draagt contactlenzen",
+      "en": "Do you wear contact lenses?",
+      "nl": "Draagt u contactlenzen?"
+    },
+    {
+      "id": "injury",
+      "card": "F06",
+      "short_en": "Something hit the eye or got into it",
+      "short_nl": "Er is iets tegen of in het oog gekomen",
+      "en": "Did anything hit the eye or get into it?",
+      "nl": "Is er iets in of tegen uw oog gekomen?"
+    },
+    {
+      "id": "injury_sharp_or_fast",
+      "card": "F06",
+      "short_en": "Sharp object, glass, or a fragment at high speed",
+      "short_nl": "Iets scherps, glas, of een splinter met hoge snelheid",
+      "en": "Was it something sharp, glass, or a small fragment flying at speed, for example while grinding, drilling or hammering?",
+      "nl": "Was het iets scherps, glas, of een splinter met hoge snelheid, bijvoorbeeld bij slijpen, boren of hameren?"
+    },
+    {
+      "id": "chemical",
+      "card": "F07",
+      "short_en": "Chemical in the eye",
+      "short_nl": "Chemische stof in het oog",
+      "en": "Did any chemical, cleaning product or cement get into the eye?",
+      "nl": "Is er een chemische stof, schoonmaakmiddel of cement in uw oog gekomen?"
+    },
+    {
+      "id": "heavy_discharge",
+      "card": "F08",
+      "short_en": "A lot of thick discharge that comes straight back",
+      "short_nl": "Veel dikke pus die na wegvegen meteen terugkomt",
+      "en": "Is there a lot of thick discharge that comes straight back after wiping?",
+      "nl": "Komt er veel dikke pus uit het oog, die na wegvegen meteen terugkomt?"
+    },
+    {
+      "id": "one_eye",
+      "card": "F09",
+      "short_en": "One eye only",
+      "short_nl": "Eén oog",
+      "en": "Is it one eye only? (Answer no if both eyes are affected.)",
+      "nl": "Gaat het om één oog? (Antwoord nee als het allebei de ogen zijn.)"
+    },
+    {
+      "id": "pupil_change",
+      "card": "F10",
+      "short_en": "One pupil looks a different size or shape",
+      "short_nl": "Eén pupil ziet er anders uit in grootte of vorm",
+      "en": "Does one pupil look bigger, smaller or a different shape from the other?",
+      "nl": "Is één pupil groter dan de andere, of anders van vorm?"
+    },
+    {
+      "id": "shingles_rash",
+      "card": "F12",
+      "short_en": "Rash or blisters on forehead, nose or around the eye",
+      "short_nl": "Blaasjes of uitslag op voorhoofd, neus of rond het oog",
+      "en": "Do you have a painful rash or blisters on your forehead, nose or around the eye?",
+      "nl": "Heeft u blaasjes of gordelroos op uw voorhoofd, neus of rond het oog?"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Never commit photos of real people (CLAUDE.md hard rule 6)
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+photos/
+captures/
+
+# Local source PDFs (only LOAD sources may be committed, see SOURCES.md)
+sources-local/
+
+# OS
+.DS_Store

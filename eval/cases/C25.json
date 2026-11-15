@@ -1,0 +1,22 @@
+{
+  "id": "C25",
+  "title": "Chemical splash, scan looks normal",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "chemical": "yes"
+    },
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "sclera": "none"
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "emergency",
+    "cards": [
+      "F07"
+    ]
+  }
+}

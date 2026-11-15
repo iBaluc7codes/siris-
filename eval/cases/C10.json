@@ -1,0 +1,19 @@
+{
+  "id": "C10",
+  "title": "Hit in the eye by a football",
+  "input": {
+    "ageYears": 16,
+    "answers": {
+      "injury": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F06"
+    ]
+  }
+}

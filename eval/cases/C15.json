@@ -1,0 +1,19 @@
+{
+  "id": "C15",
+  "title": "Blisters on the forehead next to a red eye",
+  "input": {
+    "ageYears": 70,
+    "answers": {
+      "shingles_rash": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F12"
+    ]
+  }
+}

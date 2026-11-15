@@ -1,0 +1,16 @@
+{
+  "id": "C01",
+  "title": "Itchy, watery, both eyes, no warning signs",
+  "input": {
+    "ageYears": 30,
+    "answers": {},
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "self_care",
+    "cards": [
+      "R03"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C11",
+  "title": "Cleaning product splashed in the eye",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "chemical": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "emergency",
+    "cards": [
+      "F07"
+    ]
+  }
+}

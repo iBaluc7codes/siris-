@@ -1,0 +1,21 @@
+{
+  "id": "C22",
+  "title": "Photo failed the quality check; its yellow result must be ignored",
+  "input": {
+    "ageYears": 30,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "failed",
+      "sclera": "clear"
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "self_care",
+    "cards": [
+      "R03",
+      "D07"
+    ]
+  }
+}

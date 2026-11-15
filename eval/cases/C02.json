@@ -1,0 +1,19 @@
+{
+  "id": "C02",
+  "title": "Sticky eye in the morning, one eye only",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "self_care",
+    "cards": [
+      "R03",
+      "F09"
+    ]
+  }
+}

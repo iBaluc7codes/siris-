@@ -1,0 +1,20 @@
+{
+  "id": "C23",
+  "title": "Age 35, scan shows a grey-white ring around the cornea",
+  "input": {
+    "ageYears": 35,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "arcus": true
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "routine",
+    "cards": [
+      "D04"
+    ]
+  }
+}

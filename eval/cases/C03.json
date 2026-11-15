@@ -1,0 +1,18 @@
+{
+  "id": "C03",
+  "title": "Vision has gone blurred in the red eye",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "vision": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F01"
+    ]
+  }
+}

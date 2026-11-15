@@ -1,0 +1,16 @@
+{
+  "id": "C14",
+  "title": "Baby of about two weeks with a sticky eye",
+  "input": {
+    "ageYears": 0.04,
+    "answers": {},
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F11"
+    ]
+  }
+}

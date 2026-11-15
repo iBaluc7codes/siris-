@@ -1,0 +1,19 @@
+{
+  "id": "C08",
+  "title": "Contact lens wearer with a red eye",
+  "input": {
+    "ageYears": 24,
+    "answers": {
+      "contact_lens": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F05"
+    ]
+  }
+}

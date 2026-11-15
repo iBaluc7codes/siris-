@@ -1,0 +1,18 @@
+{
+  "id": "C05",
+  "title": "Light hurts the eye",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "light": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F03"
+    ]
+  }
+}

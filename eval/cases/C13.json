@@ -1,0 +1,19 @@
+{
+  "id": "C13",
+  "title": "One pupil looks bigger than the other",
+  "input": {
+    "ageYears": 55,
+    "answers": {
+      "pupil_change": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F10"
+    ]
+  }
+}

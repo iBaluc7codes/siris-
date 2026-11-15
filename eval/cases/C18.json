@@ -1,0 +1,20 @@
+{
+  "id": "C18",
+  "title": "Child of three, scan shows a white pupil",
+  "input": {
+    "ageYears": 3,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "whitePupil": true
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "gp_soon",
+    "cards": [
+      "D02"
+    ]
+  }
+}

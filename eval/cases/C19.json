@@ -1,0 +1,20 @@
+{
+  "id": "C19",
+  "title": "Adult of seventy, scan shows a grey pupil",
+  "input": {
+    "ageYears": 70,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "whitePupil": true
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "routine",
+    "cards": [
+      "D02"
+    ]
+  }
+}

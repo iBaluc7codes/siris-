@@ -1,0 +1,19 @@
+{
+  "id": "C20",
+  "title": "Not sure whether vision has changed",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "vision": "unsure"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F01",
+      "R04"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C07",
+  "title": "Headache with a red eye but no eye pain",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "headache_nausea": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F04"
+    ]
+  }
+}

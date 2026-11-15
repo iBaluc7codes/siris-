@@ -1,0 +1,18 @@
+{
+  "id": "C12",
+  "title": "Thick discharge that comes straight back",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "heavy_discharge": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F08"
+    ]
+  }
+}

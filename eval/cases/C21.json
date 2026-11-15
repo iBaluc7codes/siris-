@@ -1,0 +1,22 @@
+{
+  "id": "C21",
+  "title": "Pain question not answered yet",
+  "input": {
+    "ageYears": 30,
+    "answers": {},
+    "allOtherAnswers": "no",
+    "omit": [
+      "pain"
+    ]
+  },
+  "expect": {
+    "status": "incomplete",
+    "level": null,
+    "cards": [
+      "R04"
+    ],
+    "missing": [
+      "pain"
+    ]
+  }
+}

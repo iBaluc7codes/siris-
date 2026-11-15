@@ -1,0 +1,23 @@
+{
+  "id": "C17",
+  "title": "Light hurts the eye, scan looks normal (scan must not lower urgency)",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "light": "yes"
+    },
+    "allOtherAnswers": "no",
+    "scan": {
+      "quality": "ok",
+      "sclera": "none",
+      "redness": "diffuse"
+    }
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F03"
+    ]
+  }
+}

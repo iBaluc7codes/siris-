@@ -1,0 +1,20 @@
+{
+  "id": "C04",
+  "title": "Real pain in the eye",
+  "input": {
+    "ageYears": 30,
+    "answers": {
+      "pain": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "same_day",
+    "cards": [
+      "F02",
+      "F09"
+    ]
+  }
+}

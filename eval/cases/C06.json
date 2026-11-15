@@ -1,0 +1,21 @@
+{
+  "id": "C06",
+  "title": "Painful red eye with headache and vomiting",
+  "input": {
+    "ageYears": 62,
+    "answers": {
+      "pain": "yes",
+      "headache_nausea": "yes",
+      "vision": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "emergency",
+    "cards": [
+      "F04"
+    ]
+  }
+}
