@@ -6,18 +6,22 @@ It is being built for the Create AI Agents Championship (Dubai). Prototype, pitc
 
 The owner does not code. Explain every step in plain language, work in small steps, and say what you changed and how to check it.
 
-## Scope for the January prototype
-In scope:
-- **Scan:** guided eye photo in a web app, quality check, five visible signs (redness, yellow sclera, white pupil or cataract, pterygium, arcus), pupil size where reliable.
-- **Ask:** the red-flag questions in `knowledge/triage/`.
-- **Decide:** urgency level plus a plain explanation.
-- **Act:** find care nearby, create a reminder or calendar entry, produce a summary the person can show a doctor.
-- **Follow up:** check back until the person has been seen.
-- **Training mode:** the same engine running on practice cases from `eval/`.
+## Scope: one project, all modules (owner decision, 25 November 2026)
+The owner chose to combine four student projects (EyeSpy, Ogler EyeScan, Eyeagnosis, RetinaMind) and his own iris idea into Siris. The step-by-step plan is `docs/BUILD-PLAN.md`; follow it in order.
+
+User-facing in the January prototype:
+- **Core loop:** Ask, Decide, Act, Follow up (`siris/engine`, `siris/tools.py`).
+- **Module A, front-of-eye scan** (EyeSpy and Ogler scope): quality check, pupils, yellow sclera, redness, white pupil, arcus where reliable, pigmented spot diary (`siris/scan`).
+- **Module B, retina diabetic eye check** (Eyeagnosis scope): demo on public retina photos, flag only (`siris/retina`).
+- **Module C, training mode:** the same engine on practice cases (`siris/training`).
+
+Research only, never user-facing (`research/`):
+- **R1, iris and health:** preregistered study design and analysis code tested on fake data.
+- **R2, retina and autism/ADHD** (RetinaMind scope): protocol and leakage-safe harness tested on fake data.
 
 Out of scope until after January:
-- Any health conclusion from iris patterns.
-- Retina imaging.
+- Any health conclusion from iris patterns or any neurodevelopmental result shown to a user.
+- Phone retina-camera hardware.
 - Real clinic booking systems.
 - A native mobile app.
 
@@ -32,16 +36,20 @@ Out of scope until after January:
 8. **Original work only.** Do not copy code from other eye-scanner projects. Open-source libraries are fine when the licence allows commercial use; record each one in `docs/licences.md`.
 9. **Follow `SOURCES.md` use rules.** Only LOAD sources may be committed.
 10. **Tell the user they are talking to an AI.**
+11. **No neurodevelopmental or iris-based health output to any user.** Autism, ADHD and iris-health code lives in `research/` and is never imported by `siris/` (a test enforces this from Step 6.2).
+12. **Retina results are flags, not grades.** Siris never shows a diabetic retinopathy grade, and an unusable retina photo is never reported as normal.
+13. **Datasets need a licence row first.** No dataset is downloaded or used until `docs/licences.md` has a row with its terms and permission status. Models trained on non-commercial data are marked "non-commercial, demo only".
 
 ## Repo layout
 ```
 CLAUDE.md
 SOURCES.md
-knowledge/   finding cards, one file per card
-agent/       agent instructions and custom tools
-app/         web app (camera, questions, results)
-eval/        test cases with expected urgency and expected questions
-docs/        research reports, licences, backlog, pitch material
+knowledge/   cards, one file per card (triage, normal, scan; retina from Step 5.2)
+siris/       engine, scan, tools, agent, try-out; later web, retina, training
+eval/        test cases with expected urgency
+tests/       all checks, and artificial eyes for the scan tests
+research/    iris study and neuro study (never imported by siris/)
+docs/        build plan, scan method, licences, backlog, pitch material
 ```
 
 ## Technology choices

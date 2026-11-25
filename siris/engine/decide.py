@@ -38,7 +38,7 @@ QUESTION_RULES: dict[str, tuple[str, str] | None] = {
     "pupil_change": ("same_day", "One pupil looks different from the other."),
     "shingles_rash": ("same_day", "There is a rash or blisters near the eye."),
     # Card F09, owner decision 25 Nov 2026: card R01 applies, so one eye only means same day.
-    "one_eye": ("same_day", "Only one eye is affected. A red eye on one side only is checked the same day."),
+    "one_eye": ("same_day", "Only one eye is affected."),
 }
 
 CARD_OF = {

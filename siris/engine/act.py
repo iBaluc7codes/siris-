@@ -70,6 +70,15 @@ ANSWER_LABEL = {
     "nl": {"yes": "ja", "no": "nee", "unsure": "weet niet"},
 }
 
+#: Plain words for each urgency level, so the summary never shows a code like "same_day".
+ADVICE_LABEL = {
+    "emergency": "emergency, get help now",
+    "same_day": "same day, get the eye checked today",
+    "gp_soon": "see a doctor within the next few days",
+    "routine": "routine appointment, not urgent",
+    "self_care": "self-care at home, watching for the warning signs",
+}
+
 SCAN_LABELS = {
     "sclera": "White of the eye",
     "white_pupil": "White or grey pupil",
@@ -114,7 +123,8 @@ def make_summary(
                 continue
             lines.append(f"- {label}: {'seen' if v is True else v}")
     lines.append("")
-    lines.append(f"Advice given: {decision.level or 'none yet (questions unanswered)'}")
+    advice = ADVICE_LABEL[decision.level] if decision.level else "none yet (questions unanswered)"
+    lines.append(f"Advice given: {advice}")
     for r in decision.reasons:
         lines.append(f"- {r.text} [{r.card}]")
     return "\n".join(lines)

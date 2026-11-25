@@ -140,3 +140,25 @@ def test_summary_says_ai_and_not_a_diagnosis_and_lists_every_question():
     assert "AI assistant" in s and "not a diagnosis" in s
     for q in QUESTIONS:
         assert q.short_en in s
+
+
+def test_summary_uses_plain_words_for_every_level():
+    """The summary is shown to a doctor: no program codes such as "same_day" or "gp_soon"."""
+    for qid in (None, "one_eye", "chemical"):
+        answers = {**all_no(), qid: "yes"} if qid else all_no()
+        for age in (0.03, 30):
+            d = decide(TriageInput(answers=answers, age_years=age))
+            s = make_summary(age, answers, d)
+            assert not any(level in s for level in ("same_day", "gp_soon", "self_care")), s
+    for level in LEVELS:
+        d = decide(TriageInput(answers=all_no(), age_years=30))
+        d.level = level
+        assert "_" not in make_summary(30, all_no(), d).split("Advice given:")[1].splitlines()[0]
+
+
+def test_reasons_never_state_a_timing_that_could_contradict_the_headline():
+    """A reason such as "checked the same day" under an emergency headline could make someone wait."""
+    for qid in QUESTION_IDS:
+        d = decide(TriageInput(answers={**all_no(), qid: "yes"}, age_years=30))
+        for r in d.reasons:
+            assert not re.search(r"same day|today|within", r.text, re.I), r.text

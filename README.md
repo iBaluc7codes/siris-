@@ -14,7 +14,9 @@ Prototype. The medical content has not yet been reviewed by an eye professional 
 | 4. Camera, quality check, measurements | Started. Photo quality, pupil-to-iris ratio and yellowness work on artificial test eyes. Not yet tried on a real photo. No web app yet. |
 | 5. Training mode | Not started. `python -m siris.cli --case C06` replays cases already. |
 
-86 checks pass: every case, every safety rule, the agent tools and the scan code.
+88 checks pass: every case, every safety rule, the agent tools and the scan code.
+
+**Next steps:** `docs/BUILD-PLAN.md` has the full plan, one step at a time, with a ready prompt for Claude Code per step.
 
 ## Try it
 
