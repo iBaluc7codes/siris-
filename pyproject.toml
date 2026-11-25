@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siris"
+version = "0.2.0"
+description = "Siris: an AI agent for eye complaints. Scan, Ask, Decide, Act, Follow up."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.5",
+    "opencv-python-headless==5.1.0.95",
+]
+
+[project.optional-dependencies]
+agent = ["claude-agent-sdk==0.2.189"]
+landmarks = ["mediapipe==1.2.3"]
+dev = ["pytest==9.2.0", "pyyaml"]
+
+[project.scripts]
+siris-try = "siris.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["siris*"]
+
+[tool.setuptools.package-data]
+siris = ["*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

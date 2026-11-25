@@ -1,6 +1,6 @@
 # Siris foundation layer: source library
 
-Compiled 15 November 2026. This file is the index for `knowledge/`. Every finding card must point to a row here.
+Compiled 15 November 2026, updated 25 November 2026. This file is the index for `knowledge/`. Every finding card must point to a row here.
 
 ## How to use this file
 
@@ -30,6 +30,12 @@ Download the PDFs yourself into a local folder outside the repo. Only LOAD sourc
 | Paediatric red eye red flags | https://pmc.ncbi.nlm.nih.gov/articles/PMC5198670/ | SUMMARISE | N | Child-specific red flags, abnormal red reflex |
 | Community Eye Health Journal, red eye first aid | https://cehjournal.org/?p=2313 | SUMMARISE (CC BY-NC 4.0) | V | Primary-level differential table for health workers worldwide. Images belong to the photographers. |
 | NHG-Standaard Rood oog en oogtrauma (M57) | https://www.nhg.org/standaarden/volledig/nhg-standaard-rood-oog-en-oogtrauma | SUMMARISE | V partly | Dutch alarm symptoms and same-day referral rules. Full current text still to be read at source. |
+| StatPearls, Acute Angle-Closure Glaucoma (NBK430857) | https://www.ncbi.nlm.nih.gov/books/NBK430857/ | SUMMARISE | V | Symptoms (pain, headache, halos, nausea, vomiting) and emergency status. Card F04. |
+| EyeWiki, Chemical (Alkali and Acid) Injury, reviewed 2 Sep 2026 | https://eyewiki.aao.org/Chemical_(Alkali_and_Acid)_Injury_of_the_Conjunctiva_and_Cornea | SUMMARISE | V | Rinse at once with tap water; do not wait; no neutralising; open-globe exception. Card F07. |
+| EyeWiki, Ocular Penetrating and Perforating Injuries | https://eyewiki.aao.org/Ocular_Penetrating_and_Perforating_Injuries | SUMMARISE | V | Hidden fragment in up to 40%; no pressure on the eye; repair within 24 h. Card F06. |
+| StatPearls, Ophthalmia Neonatorum, updated 7 Jul 2025 | https://www.statpearls.com/point-of-care/26203 | SUMMARISE | V | First 28 days; gonococcal form is an emergency. Card F11. |
+| StatPearls, Herpes Zoster Ophthalmicus, updated 14 Sep 2025 (NBK557779) | https://www.ncbi.nlm.nih.gov/books/NBK557779/ | SUMMARISE | V | Antivirals within 72 h; Hutchinson sign; emergency with eye involvement. Card F12. |
+| NICE NG12 via GPnotebook (absent red reflex; jaundice age 40+) | https://gpnotebook.com/en-GB/pages/ophthalmology/absent-red-reflex-in-children-nice-urgent-cancer-referral-guidance | REFERENCE | V (secondary) | 2-week referral rules. Cards D01, D02. Read the NICE text itself before launch. |
 | NHG-TriageWijzer | https://triagewijzer.nhg.org/ingangsklachten | REFERENCE | N | Urgency levels. Licensed, do not reproduce. |
 
 ## B. Anatomy and normal variation

@@ -1,0 +1,22 @@
+{
+  "id": "C26",
+  "title": "Chemical splash while grinding: must not be told to rinse",
+  "input": {
+    "ageYears": 38,
+    "answers": {
+      "chemical": "yes",
+      "injury": "yes",
+      "injury_sharp_or_fast": "yes",
+      "one_eye": "yes"
+    },
+    "allOtherAnswers": "no"
+  },
+  "expect": {
+    "status": "complete",
+    "level": "emergency",
+    "cards": [
+      "F06",
+      "F07"
+    ]
+  }
+}

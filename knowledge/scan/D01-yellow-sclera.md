@@ -11,6 +11,7 @@ sources:
   JPM: 'Smartphone jaundice app, J Pers Med 2021;11:928 (PMC8466674), CC BY.'
   BIL: 'Mariakakis et al., BiliScreen, IMWUT 2017.'
   OUT: 'Outlaw et al., PLoS One 2020;15:e0216970 (PMC7051077), CC BY.'
+  NG12: 'NICE NG12 Suspected cancer: recognition and referral (2015), as summarised by GPnotebook. Secondary source; read NICE text before launch.'
 ---
 
 # D01. Yellow white of the eye (gele oogwit, geelzucht)
@@ -22,5 +23,7 @@ sources:
   - 89.7% sensitivity and 96.8% specificity in 70 people, using a 3D-printed light box. [V: BIL]
   - Flash and no-flash pair from the phone screen, no colour card: r = 0.75 against blood bilirubin in 37 newborns. [V: OUT]
 - **What Siris reports:** one of three levels only: "no yellow seen", "possibly yellow, retake in daylight", "clearly yellow". Never a bilirubin number. [project design rule]
-- **Urgency:** clearly yellow and new: see a doctor within a few days. The same day if the person feels unwell, is confused, has a fever or has belly pain. [T, verify]
+- **Urgency:** clearly yellow and new: see a doctor within a few days. In adults aged 40 and over, UK guidance asks the GP to refer jaundice on a suspected-cancer pathway within 2 weeks, so the GP visit should not wait. [V: NG12, secondary]
+- **Same day:** if the person feels unwell, is confused, has a fever or has belly pain. [T, verify]
+- **Without a colour reference:** Siris reports at most "possibly yellow" and asks for a retake holding white paper, because warm room light alone can make a white eye read as yellow. [project design rule, shown in tests/test_scan.py]
 - **Never:** say what is causing it.

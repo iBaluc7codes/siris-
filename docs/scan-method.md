@@ -1,6 +1,10 @@
 # Siris scan step: method notes
 
-Version 0.1, 15 November 2026. For `docs/`. These are research findings plus a proposed approach. Nothing here has been tested on a phone yet.
+Version 0.2, 25 November 2026. Sections 2 to 4 are now built in Python (`siris/scan/`) and tested on artificial eyes only. Nothing here has been tested on a real photo yet.
+
+**Built so far:** quality gate (`quality.py`), pupil-to-iris ratio with a contrast and shape gate (`pupil.py`), yellowness with white-card correction and flash minus no-flash (`sclera.py`).
+**Learned while building:** relative contrast alone let a very dark iris pass as measurable (18 vs 12 grey levels reads as 33%). The pupil gate now also needs an absolute difference of at least 15 grey levels and three times the iris noise.
+**Rule added:** without a white reference or flash pair, the sclera result is capped at "possible", because the tests show warm room light alone makes a white sclera read as yellow.
 
 ## 1. Finding the eye and iris
 - **Use:** MediaPipe Face Landmarker in the browser (Apache 2.0). It returns five points per eye: iris centre and four edge points.

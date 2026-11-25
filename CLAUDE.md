@@ -45,10 +45,11 @@ docs/        research reports, licences, backlog, pitch material
 ```
 
 ## Technology choices
-- Web app that opens the phone camera in the browser.
-- MediaPipe Face Landmarker (Apache 2.0) on the device to find the eye and iris. It does not outline the pupil; that needs a separate step.
-- Claude Agent SDK for the agent loop, with custom tools: `ask_red_flags`, `lookup_card`, `decide_urgency`, `find_care`, `schedule_follow_up`, `make_summary`.
-- The model name is a setting, not hard-coded, so cost can be compared between models.
+- **Python 3.11 or newer** for everything: engine, agent, scan. The owner chose Python on 25 November 2026.
+- Web app that opens the phone camera in the browser (not built yet). Open decision: the scan code is Python, so either the photo is processed on a server in memory and discarded, or the measurements are ported to run in the browser. Hard rule 6 must hold either way. Ask the owner before building the web app.
+- MediaPipe Face Landmarker (Apache 2.0) to find the eye and iris. It does not outline the pupil; `siris/scan/pupil.py` does that with OpenCV.
+- Claude Agent SDK (Python, `claude-agent-sdk`) for the agent loop, with custom tools: `ask_red_flags`, `lookup_card`, `decide_urgency`, `find_care`, `schedule_follow_up`, `make_summary`.
+- The model name is a setting (`SIRIS_MODEL`), not hard-coded, so cost can be compared between models.
 
 ## Build order
 1. Load cards into `knowledge/`.
@@ -58,18 +59,23 @@ docs/        research reports, licences, backlog, pitch material
 5. Training mode.
 
 ## Commands
-- `npm install`: install dependencies (Node 22.18 or newer).
-- `npm test`: run every case in `eval/cases/` plus the safety checks. Must pass before any change is done.
-- `npx tsc -p .`: type check.
-- `npm run try`: answer the questions yourself in the terminal. `npm run try -- --case C06 --region UAE` replays a case.
-- `npm run cards`: list every card and whether it is ready for users.
-- `node --env-file=.env agent/agent.ts --case C06`: run a case through Claude with the Siris tools (needs `ANTHROPIC_API_KEY`).
+- `python3 -m venv .venv && . .venv/bin/activate`: create and enter the Python environment (once per terminal).
+- `pip install -e ".[agent,landmarks,dev]"`: install everything.
+- `python -m siris.scan.landmarks --download`: download the MediaPipe model once into `models/` (not committed).
+- `pytest`: run every case in `eval/cases/`, the safety checks and the scan tests. Must pass before any change is done.
+- `python -m siris.cli`: answer the questions yourself. `python -m siris.cli --case C06 --region UAE` replays a case.
+- `python -m siris.scan photo.jpg --debug out.png`: measure a photo and save a picture of what was measured.
+- `python -m siris.card_report`: list every card and whether it is ready for users.
+- `python -m siris.agent --case C06`: run a case through Claude with the Siris tools (needs `ANTHROPIC_API_KEY`).
 
 ## How the code is split
-- `agent/engine/`: the rules. Plain code, no AI. Decides urgency from answers, age and scan. Same input, same output.
-- `agent/tools.ts`: the six agent tools, thin wrappers around the engine, so the model can explain the urgency but never change it.
-- `agent/system-prompt.md`: the agent's instructions.
+- `siris/engine/`: the rules. Plain code, no AI. Decides urgency from answers, age and scan. Same input, same output.
+- `siris/scan/`: photo quality, pupil-to-iris ratio, yellowness of the white of the eye. Only measurements leave it.
+- `siris/tools.py`: the six agent tools, thin wrappers around the engine, so the model can explain the urgency but never change it.
+- `siris/system_prompt.md`: the agent's instructions.
 - `knowledge/triage/questions.json`: the question wording. Edit wording there, not in code.
+- `tests/synthetic.py`: draws artificial eyes. Passing scan tests prove the code works, not that it is accurate on real eyes.
+- The sclera thresholds in `siris/scan/sclera.py` are uncalibrated. Never present a scan result as accurate until it has been tested on consented real photos.
 
 ## Definition of done for any change
 - The test cases in `eval/` still pass.
