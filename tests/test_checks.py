@@ -49,13 +49,12 @@ def test_every_red_flag_card_has_a_question():
             assert card.id in asked, f"red-flag card {card.id} has no question"
 
 
-def test_single_yes_never_gives_self_care_except_one_eye():
+def test_single_yes_never_gives_self_care():
+    """Card R01: any red flag means at least same-day advice. Includes one eye only (owner decision 25 Nov 2026)."""
     for qid in QUESTION_IDS:
         d = decide(TriageInput(answers={**all_no(), qid: "yes"}, age_years=30))
-        if qid == "one_eye":
-            assert d.level == "self_care"
-        else:
-            assert d.level != "self_care", f'"yes" to {qid} gave self-care'
+        assert d.level != "self_care", f'"yes" to {qid} gave self-care'
+    assert decide(TriageInput(answers={**all_no(), "one_eye": "yes"}, age_years=30)).level == "same_day"
 
 
 def test_unsure_is_never_milder_than_yes():

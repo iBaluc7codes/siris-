@@ -37,7 +37,8 @@ QUESTION_RULES: dict[str, tuple[str, str] | None] = {
     "heavy_discharge": ("same_day", "There is a lot of thick discharge."),
     "pupil_change": ("same_day", "One pupil looks different from the other."),
     "shingles_rash": ("same_day", "There is a rash or blisters near the eye."),
-    "one_eye": None,  # card F09: raises concern, does not change the level
+    # Card F09, owner decision 25 Nov 2026: card R01 applies, so one eye only means same day.
+    "one_eye": ("same_day", "Only one eye is affected. A red eye on one side only is checked the same day."),
 }
 
 CARD_OF = {
@@ -113,8 +114,6 @@ def decide(inp: TriageInput) -> Decision:
     elif is_yes("injury_sharp_or_fast"):
         first_aid.append(Note("F06", FIRST_AID_NO_PRESS))
 
-    if is_yes("one_eye"):
-        notes.append(Note("F09", "Only one eye is affected. That makes the warning signs more important to watch."))
     if age < NEWBORN_MAX_YEARS:
         reasons.append(Reason("F11", "same_day", "rule", "A baby under 4 weeks old with a red or sticky eye is checked the same day."))
 

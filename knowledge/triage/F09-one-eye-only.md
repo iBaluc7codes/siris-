@@ -13,4 +13,4 @@ sources:
 - **Ask (EN):** "Is it one eye or both?"
 - **Ask (NL):** "Is het één oog of allebei?"
 - **Why:** listed among the NICE red-eye red flags. [V: S1] Serious causes are more often one-sided. [T]
-- **Urgency:** not an emergency by itself. It raises concern and makes the other questions more important. [project reading, T]
+- **Urgency:** same day, also when it is the only warning sign. Not an emergency by itself. [owner decision 25 Nov 2026: card R01 applies (any red flag means same day), the more cautious reading; needs professional review]
